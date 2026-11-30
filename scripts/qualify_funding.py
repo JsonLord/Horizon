@@ -20,6 +20,11 @@ from src.research.reporting import Archive, atomic, dumps
 from src.research.service import ResearchService
 
 
+#: Qualification is deliberately bounded: the service caps ``profile.max_items``
+#: at the submitted depth, so exactly this many reviewed pages are collected.
+QUALIFICATION_DEPTH = 3
+
+
 def snapshot(root):
     return {str(p.relative_to(root)): hashlib.sha256(p.read_bytes()).hexdigest() for p in root.rglob("*") if p.is_file()}
 
@@ -54,18 +59,18 @@ async def qualify(output):
         if number == 2:
             shutil.copytree(seed / "intel", root / "intel")
         service = ResearchService(root)
-        job = await service.submit({"profile_id": "funding/de-eu", "depth": 3}, requested_by="github_actions")
+        job = await service.submit({"profile_id": "funding/de-eu", "depth": QUALIFICATION_DEPTH}, requested_by="github_actions")
         done = await service.wait(job["job_id"])
         if done["status"] not in ("completed", "partial"):
             raise ValueError("Funding research failed: " + str(done.get("error")))
         report = Archive(root).get(done["report_id"])
         records = report["statistics"]["funding"]["opportunities"]
         fresh = sum(any(r["verified"] and r["retrieved_at"] == item["checked_at"] for r in item["resources"]) for item in records)
-        if fresh != 3:
-            raise ValueError("Not all three official pages were collected under existing guards")
+        if fresh != QUALIFICATION_DEPTH:
+            raise ValueError(f"Not all {QUALIFICATION_DEPTH} bounded official pages were collected under existing guards")
         validate(root)
         state = verify_folders(root)
-        if state["active_count"] != 0 or state["review_count"] != 3:
+        if state["active_count"] != 0 or state["review_count"] != QUALIFICATION_DEPTH:
             raise ValueError("Qualification must not promote unreviewed applicant eligibility")
         proofs.append({"execution": number, "report_id": done["report_id"], "report_status": report["status"], "fresh_official_pages": fresh, "comparison_report_id": report["history"].get("previous_report_id"), "collection_errors": {r["opportunity_id"]: r["collection_error"] for r in records}, **state})
     first, second = proofs
