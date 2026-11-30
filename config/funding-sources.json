@@ -37,7 +37,7 @@
       "official_domains": [
         "bii.dk"
       ],
-      "url": "https://bii.dk/programs/venturelab/"
+      "url": "https://bii.dk/programs/venture-lab/"
     },
     {
       "opportunity_id": "eureka-network-program",
@@ -49,28 +49,18 @@
       "url": "https://www.eurekanetwork.org/"
     },
     {
-      "opportunity_id": "f-rderung-innovativer-gr-ndungen-berline",
-      "provider": "F\u00f6rderung",
-      "program": "F\u00f6rderung innovativer Gr\u00fcndungen \u2013 Berliner Startup Stipendium / Promotion of innovative start-ups \\- Berlin Start-up Scholarship https://reaktor.berlin/accelerator/",
-      "official_domains": [
-        "reaktor.berlin"
-      ],
-      "url": "https://reaktor.berlin/accelerator/"
-    },
-    {
       "opportunity_id": "ffe-mikrolegat",
       "provider": "Fonden for Entreprenoerskab",
       "program": "Mikrolegat",
       "official_domains": [
-        "mikrolegat.dk",
-        "ffe-ye.dk"
+        "ffefonden.dk"
       ],
-      "url": "https://mikrolegat.dk/"
+      "url": "https://mikrolegat.ffefonden.dk/"
     },
     {
       "opportunity_id": "founder-institute",
-      "provider": "Founder",
-      "program": "Founder Institute",
+      "provider": "Founder Institute",
+      "program": "Founder Institute Accelerator",
       "official_domains": [
         "fi.co"
       ],
@@ -81,9 +71,9 @@
       "provider": "Gruendungsdarlehen",
       "program": "Gruendungsdarlehen",
       "official_domains": [
-        "www\\.ibb.de"
+        "www.ibb.de"
       ],
-      "url": "https://www\\.ibb.de/de/foerderprogramme/kmu-fonds-gruendung-wachstum.html"
+      "url": "https://www.ibb.de/de/foerderprogramme/kmu-fonds-gruendung-wachstum.html"
     },
     {
       "opportunity_id": "heyfunding-grant",
@@ -92,79 +82,16 @@
       "official_domains": [
         "heyfunding.dk"
       ],
-      "url": "https://heyfunding.dk/grant"
-    },
-    {
-      "opportunity_id": "https-future4care-com",
-      "provider": "https://future4care.com/",
-      "program": "https://future4care.com/",
-      "official_domains": [
-        "future4care.com"
-      ],
-      "url": "https://future4care.com/"
-    },
-    {
-      "opportunity_id": "https-reaktor-berlin-private-program",
-      "provider": "https://reaktor.berlin/private-program/",
-      "program": "https://reaktor.berlin/private-program/",
-      "official_domains": [
-        "reaktor.berlin"
-      ],
-      "url": "https://reaktor.berlin/private-program/"
+      "url": "https://www.heyfunding.dk/grant"
     },
     {
       "opportunity_id": "https-www-dbu-de-foerderung-green-start-",
       "provider": "https://www\\.dbu.de/foerderung/green-start-up/",
       "program": "https://www\\.dbu.de/foerderung/green-start-up/",
       "official_domains": [
-        "www\\.dbu.de"
+        "www.dbu.de"
       ],
-      "url": "https://www\\.dbu.de/foerderung/green-start-up/"
-    },
-    {
-      "opportunity_id": "https-www-g4a-health",
-      "provider": "https://www\\.g4a.health/",
-      "program": "https://www\\.g4a.health/",
-      "official_domains": [
-        "www\\.g4a.health"
-      ],
-      "url": "https://www\\.g4a.health/"
-    },
-    {
-      "opportunity_id": "https-www-spinlab-co",
-      "provider": "https://www\\.spinlab.co/",
-      "program": "https://www\\.spinlab.co/",
-      "official_domains": [
-        "www\\.spinlab.co"
-      ],
-      "url": "https://www\\.spinlab.co/"
-    },
-    {
-      "opportunity_id": "https-www-startupbootcamp-org",
-      "provider": "https://www\\.startupbootcamp.org/",
-      "program": "https://www\\.startupbootcamp.org/",
-      "official_domains": [
-        "www\\.startupbootcamp.org"
-      ],
-      "url": "https://www\\.startupbootcamp.org/"
-    },
-    {
-      "opportunity_id": "https-www-unternehmertum-de-en",
-      "provider": "https://www\\.unternehmertum.de/en",
-      "program": "https://www\\.unternehmertum.de/en",
-      "official_domains": [
-        "www\\.unternehmertum.de"
-      ],
-      "url": "https://www\\.unternehmertum.de/en"
-    },
-    {
-      "opportunity_id": "https-www-weiberwirtschaft-de-home-mama",
-      "provider": "https://www\\.weiberwirtschaft.de/home/:",
-      "program": "https://www\\.weiberwirtschaft.de/home/: Mama",
-      "official_domains": [
-        "www\\.weiberwirtschaft.de"
-      ],
-      "url": "https://www\\.weiberwirtschaft.de/home/"
+      "url": "https://www.dbu.de/foerderung/green-start-up/"
     },
     {
       "opportunity_id": "ibb-investitionsbonus",
@@ -189,37 +116,31 @@
       "provider": "Innovation Fund Denmark",
       "program": "Innobooster",
       "official_domains": [
+        "danmarksinnovationsfond.dk",
         "innovationsfonden.dk"
       ],
-      "url": "https://innovationsfonden.dk/en/p/innobooster"
+      "url": "https://danmarksinnovationsfond.dk/en/programmes/innobooster/"
     },
     {
       "opportunity_id": "innovationsfonden-innofounder",
       "provider": "Innovation Fund Denmark",
       "program": "Innofounder",
       "official_domains": [
+        "danmarksinnovationsfond.dk",
         "innovationsfonden.dk"
       ],
-      "url": "https://innovationsfonden.dk/en/p/innofounder"
-    },
-    {
-      "opportunity_id": "investitionsbank-berlin-social-club-berl",
-      "provider": "Investitionsbank",
-      "program": "Investitionsbank Berlin: Social Club Berlin Start",
-      "official_domains": [
-        "www\\.ibb.de"
-      ],
-      "url": "https://www\\.ibb.de/en/foerderprogramme/berlin-start.html"
+      "url": "https://danmarksinnovationsfond.dk/en/programmes/innofounder/"
     },
     {
       "opportunity_id": "kmu-innovativ-bmbf",
-      "provider": "BMBF",
+      "provider": "BMFTR",
       "program": "KMU-innovativ",
       "official_domains": [
-        "kmu-innovativ.de",
-        "bmbf.de"
+        "bmftr.bund.de",
+        "bmbf.de",
+        "kmu-innovativ.de"
       ],
-      "url": "https://www.kmu-innovativ.de/"
+      "url": "https://www.bmftr.bund.de/DE/Forschung/Gesellschaft/ZukunftDerArbeit/KmuInnovativ/kmuinnovativ_node.html"
     },
     {
       "opportunity_id": "mikromezzanin-deutschland",
@@ -228,11 +149,121 @@
       "official_domains": [
         "mikromezzaninfonds-deutschland.de"
       ],
-      "url": "https://www.mikromezzaninfonds-deutschland.de/start.html"
+      "url": "https://www.mikromezzaninfonds-deutschland.de/"
     },
     {
-      "opportunity_id": "qualifizierung-kulturwirtschaft",
-      "provider": "Qualifizierung",
+      "opportunity_id": "ufm-euopstart",
+      "provider": "Uddannelses- og Forskningsstyrelsen",
+      "program": "EUopSTART",
+      "official_domains": [
+        "ufsn.dk",
+        "ufm.dk"
+      ],
+      "url": "https://ufsn.dk/tilskud-puljer-og-bevillinger/forsknings-og-innovationsomraadet/find-danske-tilskudsprogrammer/euopstart/"
+    },
+    {
+      "opportunity_id": "berliner-startup-stipendium",
+      "provider": "IBB",
+      "program": "Berliner Startup-Stipendium",
+      "official_domains": [
+        "ibb.de",
+        "berlin.de"
+      ],
+      "url": "https://www.ibb.de/de/foerderprogramme/berliner-startup-stipendium.html"
+    },
+    {
+      "opportunity_id": "danmark-mudp",
+      "provider": "MUDP",
+      "program": "Miljoeteknologisk Udviklings- og Demonstrationsprogram",
+      "official_domains": [
+        "mudp.dk"
+      ],
+      "url": "https://mudp.dk/"
+    },
+    {
+      "opportunity_id": "dinero-ivaerksaetterlegat",
+      "provider": "Dinero",
+      "program": "Ivaerksaetterlegat",
+      "official_domains": [
+        "dinero.dk"
+      ],
+      "url": "https://dinero.dk/ivaerksaetterlegat/"
+    },
+    {
+      "opportunity_id": "dtcf-deeptech-climate",
+      "provider": "DeepTech & Climate Fonds",
+      "program": "DTCF Growth Investment",
+      "official_domains": [
+        "dtcf.de"
+      ],
+      "url": "https://dtcf.de/"
+    },
+    {
+      "opportunity_id": "exist-gruenderstipendium",
+      "provider": "BMWK",
+      "program": "EXIST-Gruenderstipendium",
+      "official_domains": [
+        "exist.de"
+      ],
+      "url": "https://exist.de/"
+    },
+    {
+      "opportunity_id": "future4care",
+      "provider": "Future4Care",
+      "program": "Future4Care Accelerator",
+      "official_domains": [
+        "future4care.com"
+      ],
+      "url": "https://future4care.com/"
+    },
+    {
+      "opportunity_id": "g4a-health",
+      "provider": "Bayer G4A",
+      "program": "G4A Digital Health Programme",
+      "official_domains": [
+        "g4a.health"
+      ],
+      "url": "https://g4a.health/"
+    },
+    {
+      "opportunity_id": "ibb-berlin-start",
+      "provider": "IBB",
+      "program": "Berlin Start",
+      "official_domains": [
+        "ibb.de"
+      ],
+      "url": "https://www.ibb.de/en/foerderprogramme/berlin-start.html"
+    },
+    {
+      "opportunity_id": "ibb-kmu-fonds-gruendung-wachstum",
+      "provider": "IBB",
+      "program": "KMU-Fonds Gruendung & Wachstum",
+      "official_domains": [
+        "ibb.de"
+      ],
+      "url": "https://www.ibb.de/de/foerderprogramme/kmu-fonds-gruendung-wachstum.html"
+    },
+    {
+      "opportunity_id": "ibb-kmu-fonds-mikrokredite",
+      "provider": "IBB",
+      "program": "Mikrokredit aus dem KMU-Fonds",
+      "official_domains": [
+        "ibb.de"
+      ],
+      "url": "https://www.ibb.de/de/foerderprogramme/mikrokredit-aus-dem-kmu-fonds.html"
+    },
+    {
+      "opportunity_id": "ibb-pro-fit-fruehphase",
+      "provider": "IBB",
+      "program": "Pro FIT Fruehphasenfinanzierung",
+      "official_domains": [
+        "ibb.de"
+      ],
+      "url": "https://www.ibb.de/de/foerderprogramme/pro-fit-fruehphasenfinanzierung.html"
+    },
+    {
+      "opportunity_id": "ibb-qualifizierung-kulturwirtschaft",
+      "provider": "IBB",
       "program": "Qualifizierung Kulturwirtschaft",
       "official_domains": [
         "ibb.de"
@@ -240,13 +271,85 @@
       "url": "https://www.ibb.de/de/foerderprogramme/qualifizierung-kulturwirtschaft.html"
     },
     {
-      "opportunity_id": "ufm-euopstart",
-      "provider": "UFM",
-      "program": "EUopSTART",
+      "opportunity_id": "norlys-vaekstpulje",
+      "provider": "Norlys",
+      "program": "Vaekstpulje",
       "official_domains": [
-        "ufm.dk"
+        "norlys.dk"
       ],
-      "url": "https://ufm.dk/forskning-og-innovation/tilskud-til-forskning-og-innovation/find-danske-tilskudsprogrammer/euopstart"
+      "url": "https://norlys.dk/om-norlys/vaekstpulje/"
+    },
+    {
+      "opportunity_id": "otto-moensted-bright-idea",
+      "provider": "Otto Moensted Foundation",
+      "program": "The Bright Idea Award",
+      "official_domains": [
+        "omfonden.dk"
+      ],
+      "url": "https://omfonden.dk/ansoegning/"
+    },
+    {
+      "opportunity_id": "reaktor-berlin-private",
+      "provider": "Reaktor Berlin",
+      "program": "Private Accelerator Program",
+      "official_domains": [
+        "reaktor.berlin"
+      ],
+      "url": "https://reaktor.berlin/private-program/"
+    },
+    {
+      "opportunity_id": "spinlab-accelerator",
+      "provider": "SpinLab",
+      "program": "Smart City & eHealth Accelerator",
+      "official_domains": [
+        "spinlab.co"
+      ],
+      "url": "https://www.spinlab.co/"
+    },
+    {
+      "opportunity_id": "startupbootcamp",
+      "provider": "Startupbootcamp",
+      "program": "Startupbootcamp Programmes",
+      "official_domains": [
+        "startupbootcamp.org"
+      ],
+      "url": "https://startupbootcamp.org/"
+    },
+    {
+      "opportunity_id": "unternehmertum-xpreneurs",
+      "provider": "UnternehmerTUM",
+      "program": "XPRENEURS Incubator",
+      "official_domains": [
+        "unternehmertum.de"
+      ],
+      "url": "https://www.unternehmertum.de/en"
+    },
+    {
+      "opportunity_id": "velliv-foreningen",
+      "provider": "Velliv Foreningen",
+      "program": "Mental Health and Workplace Wellbeing Grant",
+      "official_domains": [
+        "vellivforeningen.dk"
+      ],
+      "url": "https://www.vellivforeningen.dk/"
+    },
+    {
+      "opportunity_id": "vision-health-pioneers",
+      "provider": "Vision Health Pioneers",
+      "program": "Healthcare Incubator Fellowship",
+      "official_domains": [
+        "visionhealthpioneers.de"
+      ],
+      "url": "https://visionhealthpioneers.de/"
+    },
+    {
+      "opportunity_id": "weiberwirtschaft",
+      "provider": "WeiberWirtschaft",
+      "program": "Gruenderinnenzentrum Berlin",
+      "official_domains": [
+        "weiberwirtschaft.de"
+      ],
+      "url": "https://www.weiberwirtschaft.de/home/"
     }
   ]
 }
